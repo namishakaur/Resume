@@ -1,0 +1,669 @@
+a {
+  text-decoration: none;
+  color: black;
+}
+/* NAVIGATION */
+.navlinks {
+  font-family: "Helvetica Neue";
+  width: 100%;
+  font-weight: "regular";
+  display: grid;
+  grid-template-columns: 1fr, 1fr, 1fr, 1fr;
+  justify-content: center;
+  align-items: center;
+}
+.intro {
+  grid-column: 1;
+}
+.resume {
+  grid-column: 2;
+}
+.aboutme {
+  grid-column: 3;
+}
+.contactme {
+  grid-column: 4;
+}
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* INTRO*/
+.roles {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  list-style: none;
+}
+.introcontainer {
+  margin-top: 0px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 200px, 200px;
+  gap: 0px;
+  margin-top: 20px;
+  justify-content: center;
+}
+.headshot {
+  grid-column: 1;
+  flex-direction: row;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rightintrotext {
+  grid-column: 2;
+  align-items: center;
+
+  justify-content: center;
+}
+/* Resume section */
+.resumettl {
+  font-family: "Helvetica Neue";
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.resumecontainer {
+  gap: 20px;
+  display: grid;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  justify-content: center;
+  grid-template-columns: 1fr, 1fr;
+  grid-template-rows: 1fr, 1fr, 1fr;
+}
+.educationcontainer {
+  grid-column: 1;
+  grid-row: 1;
+  justify-content: flex-start;
+}
+.skillscontainer {
+  grid-column: 2;
+  grid-row: span 2;
+  margin-top: 4px;
+  padding-left: 30px;
+}
+.expcontainer {
+  grid-column: 1;
+  grid-row: 2;
+}
+.example1 {
+  padding: 30px;
+  grid-column: 1;
+  grid-row: 3;
+}
+.example2 {
+  grid-column: 2;
+  grid-row: 3;
+  padding: 30px;
+}
+.educationtitle {
+  font-family: "Didot";
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+}
+
+.skillstitle {
+  font-family: "Didot";
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+.skills {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  padding-left: 20px;
+  margin: 0;
+  line-height: 2;
+}
+.exptitle {
+  font-family: "Didot";
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+}
+.education {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  padding-left: 20px;
+  margin: 0;
+  line-height: 2;
+}
+.experience {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  padding-left: 20px;
+  margin: 0;
+  line-height: 2;
+}
+/*About me */
+.aboutmettl {
+  font-family: "Helvetica Neue";
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+/*contact me */
+.contactmettl {
+  font-family: "Helvetica Neue";
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+.abtme {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+  width: 70%;
+  line-height: 1.5;
+}
+.aboutme {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+/*contactme*/
+.email {
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+}
+.footer {
+  background-color: #5dbff0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  margin-top: 40px;
+}
+.fter {
+  color: white;
+  font-family: "Helvetica Neue";
+  font-weight: 300;
+  font-size: 20px;
+
+  text-align: center;
+}
+@media only screen and (min-width: 1400px) {
+  .abtme {
+    font-size: 28px;
+  }
+  .email {
+    font-size: 28px;
+  }
+  .aboutmettl {
+    font-size: 54px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .contactmettl {
+    font-size: 54px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .resumecontainer {
+    padding-top: 30px;
+  }
+  .education {
+    font-size: 28px;
+  }
+  .skills {
+    font-size: 28px;
+  }
+  .eduicon {
+    height: 50px;
+    margin: 0;
+    padding: 0;
+    margin-top: 5px;
+  }
+  .exptitle > h4 {
+    font-size: 48px;
+    margin: 0;
+  }
+  .weicon {
+    height: 45px;
+    margin: 0;
+    padding-left: 10px;
+  }
+  .experience {
+    font-size: 28px;
+  }
+  .educationtitle > h4 {
+    font-size: 48px;
+    margin: 0;
+  }
+  .skillstitle > h4 {
+    font-size: 48px;
+    margin: 0;
+  }
+  .skillsicon {
+    height: 70px;
+    margin: 0;
+    padding: 0;
+  }
+  .exptitle > h4 {
+    font-size: 48px;
+    margin: 0;
+  }
+  .resumettl {
+    font-size: 54px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .navlinks {
+    gap: 100px;
+    justify-content: center;
+    font-size: 48px;
+  }
+
+  .headshot {
+    padding-right: 60px;
+  }
+  .introcontainer {
+    justify-content: center;
+    align-items: center;
+  }
+  h1 {
+    font-size: 54px;
+    margin: 0;
+    padding: 0;
+  }
+  .hi {
+    margin: 0;
+    padding: 0;
+    font-size: 48px;
+  }
+  .roles {
+    font-family: "Helvetica Neue";
+    font-weight: 300;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    font-size: 28px;
+    margin: 0;
+    justify-content: flex-start;
+    padding: 0px;
+  }
+  .roles > img {
+    margin-top: 10px;
+    display: flex;
+  }
+}
+
+@media only screen and (max-width: 1400px) and (min-width: 790px) {
+  /* Resume */
+  .abtme {
+    font-size: 24px;
+  }
+  .email {
+    font-size: 24px;
+  }
+  .example1 > img {
+    height: 200px;
+  }
+  .example2 > img {
+    height: 200px;
+  }
+  .resumecontainer {
+    padding-top: 30px;
+  }
+  .education {
+    font-size: 24px;
+  }
+  .skills {
+    font-size: 24px;
+  }
+  .eduicon {
+    height: 50px;
+    margin: 0;
+    padding: 0;
+    margin-top: 5px;
+  }
+  .exptitle > h4 {
+    font-size: 32px;
+    margin: 0;
+  }
+  .weicon {
+    height: 45px;
+    margin: 0;
+    padding-left: 10px;
+  }
+  .experience {
+    font-size: 24px;
+  }
+  .educationtitle > h4 {
+    font-size: 32px;
+    margin: 0;
+  }
+  .skillstitle > h4 {
+    font-size: 32px;
+    margin: 0;
+  }
+  .skillsicon {
+    height: 70px;
+    margin: 0;
+    padding: 0;
+  }
+  .exptitle > h4 {
+    font-size: 32px;
+    margin: 0;
+  }
+  .aboutmettl {
+    font-size: 40px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .resumettl {
+    font-size: 40px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .contactmettl {
+    font-size: 40px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  /* iNTRO */
+  .introcontainer {
+    justify-content: center;
+    align-items: center;
+  }
+  .navlinks {
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    width: 100%;
+    gap: 100px;
+    display: grid;
+  }
+  h1 {
+    font-size: 48px;
+    margin: 0;
+    padding: 0;
+  }
+  .hi {
+    font-size: 38px;
+    margin: 0;
+    padding: 0;
+  }
+  .headshot {
+    padding-right: 60px;
+    height: 300px;
+    padding-top: 20px;
+    grid-column: 1;
+    display: flex;
+  }
+  .rightintrotext {
+    margin-top: 40px;
+    grid-column: 2;
+  }
+  .roles {
+    font-size: 28px;
+    margin: 0px;
+    padding: 0px;
+  }
+}
+@media only screen and (max-width: 790px) and (min-width: 470px) {
+  .example1 > img {
+    height: 100px;
+  }
+  .example2 > img {
+    height: 100px;
+  }
+  .resumecontainer {
+    padding-top: 30px;
+  }
+  .education {
+    font-size: 18px;
+  }
+  .abtme {
+    font-size: 18px;
+  }
+  .email {
+    font-size: 18px;
+  }
+  .skills {
+    font-size: 18px;
+  }
+  .eduicon {
+    height: 30px;
+    margin: 0;
+    padding: 0;
+    margin-top: 5px;
+  }
+  .exptitle > h4 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .weicon {
+    height: 30px;
+    margin: 0;
+    padding-left: 10px;
+  }
+  .experience {
+    font-size: 18px;
+  }
+  .educationtitle > h4 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .skillstitle > h4 {
+    font-size: 28px;
+    margin: 0;
+  }
+  .skillsicon {
+    height: 30px;
+    margin: 0;
+    padding: 0;
+  }
+  .exptitle > h4 {
+    font-size: 24px;
+    margin: 0;
+  }
+  .aboutmettl {
+    font-size: 28px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .resumettl {
+    font-size: 28px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .contactmettl {
+    font-size: 28px;
+    padding-left: 50px;
+    padding-top: 20px;
+  }
+  .introcontainer {
+    justify-content: center;
+    align-items: center;
+  }
+  .navlinks {
+    font-size: 20px;
+    gap: 40px;
+  }
+  .roles {
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+  }
+  .roles > li > img {
+    height: 25px;
+  }
+  .hi {
+    font-size: 23px;
+    margin: 0px;
+  }
+  h1 {
+    font-size: 34px;
+    margin: 0px;
+  }
+  .headshot {
+    height: 200px;
+    grid-column: 1;
+    margin: 0;
+    padding-right: 30px;
+  }
+  .rightintrotext {
+    margin-top: 15px;
+  }
+}
+@media only screen and (max-width: 470px) and (min-width: 268px) {
+  .expcontainer {
+    padding-top: 10px;
+  }
+  .resumecontainer {
+    display: grid;
+    grid-template-rows: 1fr, 1fr, 1fr, 1fr;
+    grid-template-columns: 1fr, 1fr;
+  }
+
+  .educationcontainer {
+    display: flex;
+    justify-content: flex-start;
+    grid-row: 1;
+    grid-column: span 2;
+    margin: 0px;
+  }
+  .expcontainer {
+    justify-content: flex-start;
+    margin: 0px;
+    display: flex;
+    grid-row: 2;
+    grid-column: span 2;
+  }
+  .skillscontainer {
+    justify-content: flex-start;
+    margin: 0px;
+    display: flex;
+    grid-row: 3;
+    grid-column: span 2;
+  }
+  .example1 {
+    justify-content: flex-start;
+
+    display: flex;
+    grid-row: 4;
+    grid-column: 1;
+  }
+  .example2 {
+    justify-content: flex-start;
+
+    display: flex;
+    grid-row: 4;
+    grid-column: 2;
+  }
+  .eduicon {
+    height: 17px;
+    margin: 0;
+    padding: 0;
+    margin-top: 5px;
+  }
+  .skillsicon {
+    height: 17px;
+    margin: 0;
+    padding: 0;
+  }
+  .weicon {
+    height: 17px;
+    padding: 0px;
+    margin-left: -10px;
+  }
+
+  .example1 > img {
+    height: 60px;
+  }
+  .example2 > img {
+    height: 60px;
+  }
+  .resumecontainer {
+    padding-top: 20px;
+  }
+
+  .education {
+    margin: 0px;
+    font-size: 9px;
+  }
+  .abtme {
+    font-size: 9px;
+  }
+  .email {
+    font-size: 9px;
+  }
+  .skills {
+    margin: 0px;
+    font-size: 9px;
+  }
+  .experience {
+    margin: 0px;
+    font-size: 9px;
+  }
+  .exptitle > h4 {
+    font-size: 14px;
+    margin: 0;
+  }
+  .resumettl {
+    font-size: 18px;
+  }
+  .aboutmettl {
+    font-size: 18px;
+  }
+  .contactmettl {
+    font-size: 18px;
+  }
+  .skillstitle > h4 {
+    font-size: 14px;
+    margin: 0;
+  }
+  .educationtitle > h4 {
+    font-size: 14px;
+    margin: 0;
+  }
+  .navlinks {
+    font-size: 12px;
+    gap: 20px;
+    justify-content: center;
+  }
+  .rightintrotext {
+    padding-top: 10px;
+  }
+  .roles {
+    font-size: 13px;
+    margin: 0px;
+    padding: 0px;
+  }
+  .roles > li > img {
+    height: 20px;
+  }
+  .hi {
+    font-size: 19px;
+    margin: 0px;
+  }
+  h1 {
+    font-size: 22px;
+    margin: 0;
+  }
+  .headshot {
+    height: 140px;
+    margin: 0;
+    padding-right: 10px;
+  }
+}
